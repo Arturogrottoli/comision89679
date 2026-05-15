@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clase 09 – Fetch y Promesas</title>
+
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================
+       EJEMPLO 1 – PokeAPI
+       Fetch con cadena de promesas: .then() / .catch() / .finally()
+       Spinner con spin.js · SweetAlert al hacer clic en una card
+       ========================================================== -->
+  <section class="seccion-ejemplo">
+    <h1>Ejemplo 1 – PokeAPI</h1>
+    <p class="intro">
+      Traemos <strong>10 Pokémon al azar</strong> usando
+      <code>fetch</code> + <code>.then()</code> / <code>.catch()</code> / <code>.finally()</code>.
+      Hacé clic en una card para ver SweetAlert en acción.
+    </p>
+    <button id="btnPokemon">Cargar 10 Pokémon al azar</button>
+    <p id="cargando-pokemon" style="display:none;">Cargando...</p>
+<p id="error-pokemon" class="error-msg" style="display:none;"></p>
+    <div id="cards-pokemon" class="pokemon-cards"></div>
+  </section>
+
+  <hr>
+
+  <!-- ==========================================================
+       EJEMPLO 2 – Rick & Morty API
+       Fetch con async / await + try / catch / finally
+       · Toastify al cargar el personaje
+       ========================================================== -->
+  <section class="seccion-ejemplo rick-seccion">
+    <h1>Ejemplo 2 – Rick &amp; Morty API</h1>
+    <p class="intro">
+      Traemos un <strong>personaje al azar</strong> usando
+      <code>async</code> / <code>await</code> + <code>try</code> / <code>catch</code> / <code>finally</code>.
+      Al cargar aparece una notificación Toastify.
+    </p>
+    <input id="inputRick" type="number" placeholder="ID del personaje (1 – 826)" min="1" max="826">
+    <button id="btnRick">Buscar personaje</button>
+<p id="error-rick" class="error-msg" style="display:none;"></p>
+    <div id="card-rick"></div>
+  </section>
+
+  <script src="repaso-fetch.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>
